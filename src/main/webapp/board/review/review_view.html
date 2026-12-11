@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흡연구역 MAP - 후기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link href="../../css/sub_c.css" rel="stylesheet">
+<script>
+	function goUpdate(){
+		location.href = "review_update.html";
+	}
+	function goDelete(){
+		if(confirm("정말 삭제 하시나요?")){
+			// DB 연동할 때 삭제 요청 처리
+			alert("삭제 (DB 연동 전 화면 확인용)");
+			location.href = "review_list.html";
+		}
+	}
+</script>
+</head>
+<body>
+
+<!-- ===== common_header (common_header.jsp 로 분리) ===== -->
+<script src="../../js/include.js"></script>
+	<div data-include="../../common_header.html"></div>
+<!-- 여기까지 header -->
+
+<div class="wrap">
+
+  <!-- ===== common_list 시작 ===== -->
+  <aside class="left">
+    <ul class="lmenu">
+      <li><a href="../report/report_list.html">제보 게시판</a></li>
+      <li><a href="../fix/fix_list.html">수정 및 신고 게시판</a></li>
+      <li><a href="review_list.html" class="on">후기 게시판</a></li>
+      <li><a href="../free/free_list.html">자유 게시판</a></li>
+    </ul>
+    <div class="adbox"><span>AD</span>광고</div>
+  </aside>
+  <!-- ===== common_list 끝 ===== -->
+
+  <!-- ===== 후기 상세 ===== -->
+  <main class="content">
+    <div class="head">
+      <h2>후기 게시판</h2>
+    </div>
+
+    <table class="writeForm">
+      <colgroup>
+        <col width="15%">
+        <col width="45%">
+        <col width="15%">
+        <col width="25%">
+      </colgroup>
+      <tbody>
+        <tr>
+          <th>구역 이름</th>
+          <td colspan="3"><a href="zone_view.html" class="zoneLink">유성온천역 3번 출구 앞 (대전광역시 유성구)</a></td>
+        </tr>
+        <tr>
+          <th>작성자</th>
+          <td>박진호</td>
+          <th>작성일</th>
+          <td>2026-11-13 10:15</td>
+        </tr>
+        <tr>
+          <th>별점</th>
+          <td colspan="3"><span class="rateStar">★★★★★</span> (5점)</td>
+        </tr>
+        <tr>
+          <th>후기</th>
+          <td colspan="3">
+            <div class="viewContent short">부스라 비 와도 괜찮아요.
+재떨이도 깨끗하게 관리되고, 역에서 가까워서 자주 이용합니다.</div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 이전글 | 수정 삭제 목록 | 다음글 (한 줄) -->
+    <div class="viewBar">
+      <div class="pnPrev">
+        <span class="pnLabel">이전글</span><a href="review_view.html" class="pnLink">의자도 있고 깨끗해요</a>
+        <!-- 이전글이 없을 때: <span class="pnLabel">이전글</span><span class="pnNone">이전 글이 없습니다.</span> -->
+      </div>
+
+      <div class="writeBtns">
+        <a href="javascript:goUpdate()" class="btnSave">수정</a>
+        <a href="javascript:goDelete()" class="btnCancel">삭제</a>
+        <a href="review_list.html" class="btnCancel">목록</a>
+      </div>
+
+      <div class="pnNext">
+        <span class="pnNone">다음 글이 없습니다.</span><span class="pnLabel">다음글</span>
+        <!-- 다음글이 있을 때: <a href="review_view.html" class="pnLink">글 제목</a><span class="pnLabel">다음글</span> -->
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ===== common_footer (common_footer.jsp 로 분리) ===== -->
+<footer class="foot">
+  <div data-include="../../common_footer.html"></div>
+</footer>
+
+</body>
+</html>

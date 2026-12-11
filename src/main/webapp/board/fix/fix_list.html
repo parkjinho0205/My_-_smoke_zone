@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흡연구역 MAP - 수정 및 신고 게시판</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link href="../../css/sub_c.css" rel="stylesheet">
+</head>
+<body>
+<!-- ===== common_header (common_header.jsp 로 분리) ===== -->
+<script src="../../js/include.js"></script>
+	<div data-include="../../common_header.html"></div>
+<!-- 여기까지 header -->
+
+<div class="wrap">
+
+  <!-- ===== common_list 시작 ===== -->
+  <aside class="left">
+    <ul class="lmenu">
+      <li><a href="../report/report_list.html">제보 게시판</a></li>
+      <li><a href="fix_list.html" class="on">수정 및 신고 게시판</a></li>
+      <li><a href="../review/review_list.html">후기 게시판</a></li>
+      <li><a href="../free/free_list.html">자유 게시판</a></li>
+    </ul>
+    <div class="adbox"><span>AD</span>광고</div>
+  </aside>
+  <!-- ===== common_list 끝 ===== -->
+
+  <!-- ===== 수정 및 신고 목록 ===== -->
+  <main class="content">
+    <div class="head">
+      <h2>수정 및 신고 게시판</h2>
+      <form class="search" onsubmit="return false">
+        <select aria-label="검색 조건">
+        	<option>제목</option>
+        	<option>대상 구역</option>
+        	<option>내용</option>
+        </select>
+        <input type="text" aria-label="검색어" placeholder="검색어 입력">
+        <button type="submit" aria-label="검색"></button>
+      </form>
+    </div>
+
+    <div class="tbl">
+      <table>
+        <colgroup>
+          <col width="8%">
+          <col width="12%">
+          <col width="30%">
+          <col width="20%">
+          <col width="10%">
+          <col width="10%">
+          <col width="10%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>번호</th>
+            <th>유형</th>
+            <th>제목</th>
+            <th>대상 구역</th>
+            <th>작성자</th>
+            <th>등록일</th>
+            <th>처리상태</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>8</td>
+            <td>폐쇄</td>
+            <td class="t"><a href="fix_view.html">흡연부스가 철거됐어요</a></td>
+            <td>천안역 동부광장</td>
+            <td>박진호</td>
+            <td>2026-11-12</td>
+            <td><span class="stWait">대기</span></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>위치 오류</td>
+            <td class="t"><a href="fix_view.html">지도 위치가 길 건너편으로 찍혀 있어요</a></td>
+            <td>아산터미널 후문</td>
+            <td>회원2</td>
+            <td>2026-11-11</td>
+            <td><span class="stWait">대기</span></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>정보 수정</td>
+            <td class="t"><a href="fix_view.html">운영시간이 24시간이 아니에요</a></td>
+            <td>서울시청 인근 흡연부스</td>
+            <td>회원3</td>
+            <td>2026-11-10</td>
+            <td><span class="stOk">완료</span></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>정보 수정</td>
+            <td class="t"><a href="fix_view.html">실외가 아니라 부스 형태입니다</a></td>
+            <td>대전 둔산동 공원 옆</td>
+            <td>회원4</td>
+            <td>2026-11-08</td>
+            <td><span class="stOk">완료</span></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>기타</td>
+            <td class="t"><a href="fix_view.html">재떨이가 없어졌어요</a></td>
+            <td>유성온천역 3번 출구 앞</td>
+            <td>회원5</td>
+            <td>2026-11-07</td>
+            <td><span class="stOk">완료</span></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>위치 오류</td>
+            <td class="t"><a href="fix_view.html">출구 번호가 잘못 적혀 있어요</a></td>
+            <td>유성온천역 3번 출구 앞</td>
+            <td>회원6</td>
+            <td>2026-11-05</td>
+            <td><span class="stNo">반려</span></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>폐쇄</td>
+            <td class="t"><a href="fix_view.html">공사 중이라 이용할 수 없어요</a></td>
+            <td>대전 둔산동 공원 옆</td>
+            <td>회원7</td>
+            <td>2026-11-04</td>
+            <td><span class="stOk">완료</span></td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>정보 수정</td>
+            <td class="t"><a href="fix_view.html">구역 이름을 바꿔 주세요</a></td>
+            <td>서울시청 인근 흡연부스</td>
+            <td>회원8</td>
+            <td>2026-11-02</td>
+            <td><span class="stNo">반려</span></td>
+          </tr>
+          <!-- 글이 하나도 없을 때: 7칸을 합쳐서 한 줄로
+          <tr>
+            <td colspan="7">등록된 글이 없습니다.</td>
+          </tr>
+          -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 페이징 + 신고하기 버튼 -->
+    <div class="pagebar">
+      <span class="pb-l"></span>
+      <nav class="paging" aria-label="페이지">
+        <a href="#">&laquo;</a>
+        <a href="#" class="on">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">5</a>
+        <a href="#">&raquo;</a>
+      </nav>
+      <div class="pb-r">
+        <a href="fix_write.html" class="btnWrite">신고하기</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ===== common_footer (common_footer.jsp 로 분리) ===== -->
+<footer class="foot">
+  <div data-include="../../common_footer.html"></div>
+</footer>
+
+</body>
+</html>

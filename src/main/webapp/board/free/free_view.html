@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흡연구역 MAP - 자유 게시판</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link href="../../css/sub_c.css" rel="stylesheet">
+<script src="../../js/common.js"></script>
+<script>
+	// 댓글 등록
+	function goCmt(){
+		if(isEmpty(cmt.t_comment, "댓글 내용을 입력하세요."))return;
+
+		// DB 연동할 때 아래 3줄 사용
+		// cmt.method = "post";
+		// cmt.action = "Free?t_gubun=commentSave";
+		// cmt.submit();
+		alert("댓글 등록 (DB 연동 전 화면 확인용)");
+	}
+
+	// 댓글 삭제 (no : 댓글 번호)
+	function goCmtDelete(no){
+		if(confirm("댓글을 삭제 하시나요?")){
+			// DB 연동할 때 댓글 삭제 요청 처리
+			alert("댓글 삭제 (DB 연동 전 화면 확인용)");
+		}
+	}
+
+	function goUpdate(){
+		location.href = "free_update.html";
+	}
+	function goDelete(){
+		if(confirm("정말 삭제 하시나요?")){
+			// DB 연동할 때 삭제 요청 처리
+			alert("삭제 (DB 연동 전 화면 확인용)");
+			location.href = "free_list.html";
+		}
+	}
+</script>
+</head>
+<body>
+
+
+<!-- ===== common_header (common_header.jsp 로 분리) ===== -->
+<script src="../../js/include.js"></script>
+	<div data-include="../../common_header.html"></div>
+<!-- 여기까지 header -->
+
+<div class="wrap">
+
+  <!-- ===== common_list 시작 ===== -->
+  <aside class="left">
+    <ul class="lmenu">
+      <li><a href="../report/report_list.html">제보 게시판</a></li>
+      <li><a href="../fix/fix_list.html">수정 및 신고 게시판</a></li>
+      <li><a href="../review/review_list.html">후기 게시판</a></li>
+      <li><a href="free_list.html" class="on">자유 게시판</a></li>
+    </ul>
+    <div class="adbox"><span>AD</span>광고</div>
+  </aside>
+  <!-- ===== common_list 끝 ===== -->
+
+  <!-- ===== 자유 게시판 상세 ===== -->
+  <main class="content">
+    <div class="head">
+      <h2>자유 게시판</h2>
+    </div>
+
+    <table class="writeForm">
+      <colgroup>
+        <col width="15%">
+        <col width="45%">
+        <col width="15%">
+        <col width="25%">
+      </colgroup>
+      <tbody>
+        <tr>
+          <th>제목</th>
+          <td colspan="3">요즘 날씨에 야외 구역 어떠세요?</td>
+        </tr>
+        <tr>
+          <th>작성자</th>
+          <td>박진호</td>
+          <th>작성일</th>
+          <td>2026-11-16 19:05</td>
+        </tr>
+        <tr>
+          <th>조회수</th>
+          <td colspan="3">32</td>
+        </tr>
+
+        <tr>
+          <th>내용</th>
+          <td colspan="3">
+            <div class="viewContent">날이 추워지니까 야외 흡연구역은 이용하기가 좀 힘드네요.
+바람 막아 주는 부스형 구역 아시는 분 추천 부탁드립니다.
+
+저는 유성온천역 앞 부스를 자주 가는데 괜찮더라고요.</div>
+          </td>
+        </tr>
+        <!-- 첨부파일이 사진(jpg, png, gif 등)인 글 : 사진을 바로 보여 줌 -->
+		<tr>
+
+		  <th>사진</th>
+		  <td colspan="3">
+		    <a href="../../attach/free_attach/free_sample.jpg" target="_blank" class="viewPhoto"><img src="../../attach/free_attach/free_sample.jpg" alt="첨부 사진"></a>
+		  </td>
+		</tr>
+		<!-- 첨부파일이 사진이 아닌 글(pdf, hwp 등)은 위 tr 대신 아래 tr 사용
+		<tr>
+		  <th>첨부파일</th>
+		  <td colspan="3">
+		    <a href="../upload/free_sample.pdf" download class="fileLink"><span class="fileIcon"></span>free_sample.pdf</a>
+		  </td>
+		</tr>
+		-->
+      </tbody>
+    </table>
+
+    <!-- ===== 댓글 ===== -->
+    <h3 class="secTitle">댓글 3개</h3>
+    <ul class="cmtList">
+      <li>
+        <div class="cmtHead">
+          <b>회원2</b><span>2026-11-16 19:40</span>
+        </div>
+        <p>시청역 근처 부스도 바람 잘 막아 줘요.</p>
+      </li>
+      <li>
+        <div class="cmtHead">
+          <b>박진호</b><span>2026-11-16 20:02</span>
+          <!-- 삭제는 본인 댓글에만 보이게 할 부분 -->
+          <a href="javascript:goCmtDelete('C002')">삭제</a>
+        </div>
+        <p>오 감사합니다. 다음에 가 볼게요.</p>
+      </li>
+      <li>
+        <div class="cmtHead">
+          <b>회원5</b><span>2026-11-17 08:15</span>
+        </div>
+        <p>천안역 동부광장도 지붕이 있어서 괜찮습니다.</p>
+      </li>
+
+      <!-- 댓글이 하나도 없을 때
+      <li class="none">첫 댓글을 남겨 보세요.</li>
+      -->
+    </ul>
+
+    <!-- 댓글 쓰기 -->
+    <form name="cmt">
+      <input type="hidden" name="t_no" value="10">
+      <div class="cmtForm">
+        <textarea name="t_comment" maxlength="300" placeholder="댓글을 입력하세요"></textarea>
+        <a href="javascript:goCmt()">등록</a>
+      </div>
+    </form>
+
+    <!-- 이전글 | 수정 삭제 목록 | 다음글 (한 줄) -->
+    <div class="viewBar">
+      <div class="pnPrev">
+        <span class="pnLabel">이전글</span><a href="free_view.html" class="pnLink">유성 쪽 흡연부스 새로 생겼네요</a>
+        <!-- 이전글이 없을 때: <span class="pnLabel">이전글</span><span class="pnNone">이전 글이 없습니다.</span> -->
+      </div>
+
+      <!-- 수정, 삭제는 본인 글에만 보이게 할 부분 -->
+      <div class="writeBtns">
+        <a href="javascript:goUpdate()" class="btnSave">수정</a>
+        <a href="javascript:goDelete()" class="btnCancel">삭제</a>
+        <a href="free_list.html" class="btnCancel">목록</a>
+      </div>
+
+      <div class="pnNext">
+        <span class="pnNone">다음 글이 없습니다.</span><span class="pnLabel">다음글</span>
+        <!-- 다음글이 있을 때: <a href="free_view.html" class="pnLink">글 제목</a><span class="pnLabel">다음글</span> -->
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ===== common_footer (common_footer.jsp 로 분리) ===== -->
+<footer class="foot">
+  <div data-include="../../common_footer.html"></div>
+</footer>
+
+</body>
+</html>

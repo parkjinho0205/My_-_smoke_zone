@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>흡연구역 MAP - 후기 게시판</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<link href="../../css/sub_c.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ===== common_header (common_header.jsp 로 분리) ===== -->
+<script src="/My_박진호_smoke_zone/js/include.js"></script>
+	<div data-include="/My_박진호_smoke_zone/common_header.html"></div>
+<!-- 여기까지 header -->
+
+<div class="wrap">
+
+  <!-- ===== common_list 시작 ===== -->
+  <aside class="left">
+    <ul class="lmenu">
+      <li><a href="../report/report_list.html">제보 게시판</a></li>
+      <li><a href="../fix/fix_list.html">수정 및 신고 게시판</a></li>
+      <li><a href="review_list.html" class="on">후기 게시판</a></li>
+      <li><a href="../free/free_list.html">자유 게시판</a></li>
+    </ul>
+    <div class="adbox"><span>AD</span>광고</div>
+  </aside>
+  <!-- ===== common_list 끝 ===== -->
+
+  <!-- ===== 후기 목록 ===== -->
+  <main class="content">
+    <div class="head">
+      <h2>후기 게시판</h2>
+      <form class="search" onsubmit="return false">
+        <select aria-label="검색 조건"><option>구역 이름</option><option>내용</option></select>
+        <input type="text" aria-label="검색어" placeholder="검색어 입력">
+        <button type="submit" aria-label="검색"></button>
+      </form>
+    </div>
+
+    <div class="tbl">
+      <table>
+        <colgroup>
+          <col width="8%">
+          <col width="22%">
+          <col width="12%">
+          <col width="34%">
+          <col width="12%">
+          <col width="12%">
+        </colgroup>
+        <thead>
+          <tr>
+            <th>번호</th>
+            <th>구역 이름</th>
+            <th>별점</th>
+            <th>후기</th>
+            <th>작성자</th>
+            <th>등록일</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10</td>
+            <td>유성온천역 3번 출구 앞</td>
+            <td><span class="rateStar">★★★★★</span></td>
+            <td class="t"><a href="review_view.html">부스라 비 와도 괜찮아요</a></td>
+            <td>박진호</td>
+            <td>2026-11-13</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>서울시청 인근 흡연부스</td>
+            <td><span class="rateStar">★★★★★</span></td>
+            <td class="t"><a href="review_view.html">의자도 있고 깨끗해요</a></td>
+            <td>회원2</td>
+            <td>2026-11-12</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>아산터미널 후문</td>
+            <td><span class="rateStar">★★★☆☆</span></td>
+            <td class="t"><a href="review_view.html">자리가 좁은 편이에요</a></td>
+            <td>회원3</td>
+            <td>2026-11-11</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>천안역 동부광장</td>
+            <td><span class="rateStar">★★★★☆</span></td>
+            <td class="t"><a href="review_view.html">접근성이 좋아요</a></td>
+            <td>회원4</td>
+            <td>2026-11-10</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>대전 둔산동 공원 옆</td>
+            <td><span class="rateStar">★★★☆☆</span></td>
+            <td class="t"><a href="review_view.html">밤에는 조금 어두워요</a></td>
+            <td>회원5</td>
+            <td>2026-11-09</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>유성온천역 3번 출구 앞</td>
+            <td><span class="rateStar">★★★★☆</span></td>
+            <td class="t"><a href="review_view.html">재떨이가 깨끗하게 관리돼요</a></td>
+            <td>회원6</td>
+            <td>2026-11-07</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>서울시청 인근 흡연부스</td>
+            <td><span class="rateStar">★★★★☆</span></td>
+            <td class="t"><a href="review_view.html">점심시간에는 사람이 많아요</a></td>
+            <td>회원7</td>
+            <td>2026-11-06</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>천안역 동부광장</td>
+            <td><span class="rateStar">★★☆☆☆</span></td>
+            <td class="t"><a href="review_view.html">바람이 많이 불어요</a></td>
+            <td>회원8</td>
+            <td>2026-11-04</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>아산터미널 후문</td>
+            <td><span class="rateStar">★★★★☆</span></td>
+            <td class="t"><a href="review_view.html">버스 기다리면서 이용하기 좋아요</a></td>
+            <td>회원9</td>
+            <td>2026-11-03</td>
+          </tr>
+          <tr>
+            <td>1</td>
+            <td>대전 둔산동 공원 옆</td>
+            <td><span class="rateStar">★★★★★</span></td>
+            <td class="t"><a href="review_view.html">벤치가 있어서 편해요</a></td>
+            <td>회원10</td>
+            <td>2026-11-02</td>
+          </tr>
+          <!-- 후기가 하나도 없을 때: 6칸을 합쳐서 한 줄로
+          <tr>
+            <td colspan="6">등록된 후기가 없습니다.</td>
+          </tr>
+          -->
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 페이징 + 후기 쓰기 버튼 -->
+    <div class="pagebar">
+      <span class="pb-l"></span>
+      <nav class="paging" aria-label="페이지">
+        <a href="#">&laquo;</a>
+        <a href="#" class="on">1</a>
+        <a href="#">2</a>
+        <a href="#">3</a>
+        <a href="#">4</a>
+        <a href="#">5</a>
+        <a href="#">&raquo;</a>
+      </nav>
+      <div class="pb-r">
+        <a href="review_write.html" class="btnWrite">후기 쓰기</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<!-- ===== common_footer (common_footer.jsp 로 분리) ===== -->
+<footer class="foot">
+  <div data-include="/My_박진호_smoke_zone/common_footer.html"></div>
+</footer>
+
+</body>
+</html>
