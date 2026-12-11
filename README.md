@@ -152,15 +152,11 @@ src/main/webapp
 
 | 홈 (지도) | 흡연구역 상세 |
 |---|---|
-|<img width="1920" height="953" alt="index" src="https://github.com/user-attachments/assets/6d6a3e59-203c-47eb-b8ef-7795ec62272e" />
-|<img width="641" height="943" alt="zone_view" src="https://github.com/user-attachments/assets/68967ce5-b529-495b-b6a8-9d16820f9ef7" />
-|
+|<img width="1920" height="953" alt="index" src="https://github.com/user-attachments/assets/6d6a3e59-203c-47eb-b8ef-7795ec62272e" />|<img width="641" height="943" alt="zone_view" src="https://github.com/user-attachments/assets/68967ce5-b529-495b-b6a8-9d16820f9ef7" />|
 
 | 제보 게시판 | 관리자 페이지 |
 |---|---|
-|<img width="989" height="605" alt="report_list" src="https://github.com/user-attachments/assets/bc10cdbe-74a9-4e99-9fcf-bd0bd8b99cd5" />
-|<img width="1070" height="812" alt="admin" src="https://github.com/user-attachments/assets/c5d99cd4-c56c-4696-9e7d-8a4eb825731c" />
-|
+|<img width="989" height="605" alt="report_list" src="https://github.com/user-attachments/assets/bc10cdbe-74a9-4e99-9fcf-bd0bd8b99cd5" />|<img width="1070" height="812" alt="admin" src="https://github.com/user-attachments/assets/c5d99cd4-c56c-4696-9e7d-8a4eb825731c" />|
 
 <br>
 
