@@ -151,11 +151,15 @@ src/main/webapp
 <!-- 캡처를 docs 폴더에 넣고 경로를 맞춰 주세요 -->
 
 | 홈 (지도) | 흡연구역 상세 |
-|---|---|
+|<img width="1920" height="953" alt="index" src="https://github.com/user-attachments/assets/09b771f1-deb9-453d-8ce7-c48c661b0e2f" />
+|<img width="486" height="720" alt="zone_view" src="https://github.com/user-attachments/assets/c8459de4-af74-49d6-9efe-d1977ca59444" />
+|
 | ![홈](docs/home.png) | ![상세](docs/zone_view.png) |
 
 | 제보 게시판 | 관리자 페이지 |
-|---|---|
+|<img width="874" height="939" alt="report_write" src="https://github.com/user-attachments/assets/b71a4f1f-4bcf-4fb0-a1f2-3b595f87e6ff" />
+|<img width="1070" height="812" alt="admin" src="https://github.com/user-attachments/assets/9ea4a29d-e73e-4d3b-9f63-12d79fc0873d" />
+|
 | ![제보](docs/report.png) | ![관리자](docs/admin.png) |
 
 <br>
