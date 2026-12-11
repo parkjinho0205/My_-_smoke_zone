@@ -156,7 +156,7 @@ src/main/webapp
 
 | 喫煙所の投稿 | 管理者ページ |
 |---|---|
-| <img width="989" height="605" alt="report_list" src="https://github.com/user-attachments/assets/054eec54-014d-42ea-9ab9-a9e097430a8e" /> | <img width="1070" height="812" alt="admin" src="https://github.com/user-attachments/assets/23737ae7-6faa-4bf7-aa03-0862cf419259" /> |
+| <img width="874" height="939" alt="report_write" src="https://github.com/user-attachments/assets/cbbfdb68-38c0-4e22-9790-5dee826d67fe" /> | <img width="1070" height="812" alt="admin" src="https://github.com/user-attachments/assets/23737ae7-6faa-4bf7-aa03-0862cf419259" /> |
 
 <br>
 
