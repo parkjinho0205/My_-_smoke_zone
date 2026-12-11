@@ -152,11 +152,11 @@ src/main/webapp
 
 | ホーム（地図） | 喫煙所の詳細 |
 |---|---|
-| ![ホーム](docs/home.png) | ![詳細](docs/zone_view.png) |
+| <img width="1920" height="953" alt="index" src="https://github.com/user-attachments/assets/81dbcbdf-3283-418e-bbf8-bc54e22ae45c" /> | <img width="641" height="943" alt="zone_view" src="https://github.com/user-attachments/assets/4ed6761b-8988-4cb7-9b7c-b849eca28d6a" /> |
 
 | 喫煙所の投稿 | 管理者ページ |
 |---|---|
-| ![投稿](docs/report.png) | ![管理者](docs/admin.png) |
+| <img width="989" height="605" alt="report_list" src="https://github.com/user-attachments/assets/054eec54-014d-42ea-9ab9-a9e097430a8e" /> | <img width="1070" height="812" alt="admin" src="https://github.com/user-attachments/assets/23737ae7-6faa-4bf7-aa03-0862cf419259" /> |
 
 <br>
 
